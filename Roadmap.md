@@ -28,3 +28,8 @@ Next, roughly in order. Each item is about one agent task.
    and macOS.
 10. **Config.** Wire `tui.theme`, and settings for activity rows and the
     retry interval.
+11. **TUI: link picker.** Link and unlink two existing todos from the TUI
+    (today `b` only creates a new blocker; agents and `tuido block` /
+    `unblock` link existing ones).
+12. **TUI: help screen.** One screen listing every key; the footer shows only
+    the most important ones.
